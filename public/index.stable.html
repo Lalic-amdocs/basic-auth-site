@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="topnav">
+    <a href="#" class="nav-logo" id="nav-logo">MyApp</a>
+    <div class="nav-request-tabs hidden" id="nav-request-tabs"></div>
+    <div class="nav-right" id="nav-right">
+      <a href="#" class="nav-link" id="nav-profile">Profile</a>
+      <a href="#" class="nav-link" id="nav-settings">Settings</a>
+      <button type="button" class="nav-link nav-btn" id="nav-logout">Logout</button>
+    </div>
+  </nav>
+
+  <div class="app-layout" id="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-links">
+        <a href="#" class="sidebar-link active" data-view="dashboard-view" title="Dashboard">
+          <span class="sidebar-link-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>
+          <span class="sidebar-link-text">Dashboard</span>
+        </a>
+        <a href="#" class="sidebar-link" data-view="option2-view" title="Requests">
+          <span class="sidebar-link-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+          <span class="sidebar-link-text">Requests</span>
+        </a>
+        <a href="#" class="sidebar-link" data-view="option3-view" title="Option 3"><span class="sidebar-link-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span class="sidebar-link-text">Option 3</span></a>
+        <a href="#" class="sidebar-link" data-view="option4-view" title="Option 4"><span class="sidebar-link-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span class="sidebar-link-text">Option 4</span></a>
+        <a href="#" class="sidebar-link" data-view="option5-view" title="Option 5"><span class="sidebar-link-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></span><span class="sidebar-link-text">Option 5</span></a>
+        <a href="#" class="sidebar-link" data-view="option6-view" title="Option 6"><span class="sidebar-link-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="sidebar-link-text">Option 6</span></a>
+        <a href="#" class="sidebar-link" data-view="option7-view" title="Option 7"><span class="sidebar-link-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span class="sidebar-link-text">Option 7</span></a>
+      </div>
+      <div class="sidebar-resize-handle" id="sidebar-resize-handle" aria-label="Resize sidebar"></div>
+    </aside>
+
+    <main class="page">
+      <div class="container">
+        <div id="auth-view" class="card">
+          <h1>Welcome</h1>
+          <div class="tabs">
+            <button type="button" class="tab active" data-tab="login">Login</button>
+            <button type="button" class="tab" data-tab="register">Register</button>
+          </div>
+          <form id="login-form" class="form">
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <p id="auth-error" class="error" aria-live="polite"></p>
+            <button type="submit">Login</button>
+          </form>
+          <form id="register-form" class="form hidden">
+            <input type="text" name="name" placeholder="Name">
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required minlength="6">
+            <p id="register-error" class="error" aria-live="polite"></p>
+            <button type="submit">Create account</button>
+          </form>
+        </div>
+
+        <div id="dashboard-view" class="card hidden">
+          <h1>Dashboard</h1>
+          <p>Hello, <strong id="user-name"></strong>.</p>
+          <p class="muted">You are logged in as <span id="user-email"></span>.</p>
+        </div>
+
+        <div id="profile-view" class="card hidden">
+          <h1>Profile</h1>
+          <p><strong>Name:</strong> <span id="profile-name"></span></p>
+          <p><strong>Email:</strong> <span id="profile-email"></span></p>
+          <p><strong>Linked email:</strong> <span id="profile-linked-email" class="muted">Not linked</span></p>
+        </div>
+
+        <div id="settings-view" class="card hidden">
+          <h1>Settings</h1>
+          <div class="form-group">
+            <label for="linked-email">Linked email</label>
+            <p class="muted small">Link an email to this account.</p>
+            <input type="email" id="linked-email" placeholder="email@example.com">
+            <button type="button" id="settings-save-linked">Save linked email</button>
+            <button type="button" id="settings-unlink" class="secondary hidden">Unlink email</button>
+          </div>
+          <p id="settings-message" class="hidden" aria-live="polite"></p>
+        </div>
+
+        <div id="option2-view" class="card hidden requests-view">
+          <h1>Requests</h1>
+          <p id="requests-loading" class="muted">Loading…</p>
+          <div id="requests-list" class="hidden"></div>
+          <p id="requests-empty" class="muted hidden">No requests yet.</p>
+          <p id="requests-error" class="error hidden"></p>
+        </div>
+
+        <div id="thread-conversation-view" class="card hidden thread-conversation-view">
+          <header class="thread-conversation-header">
+            <h1 class="thread-conversation-subject" id="thread-conversation-subject">Request</h1>
+            <p class="thread-conversation-sender" id="thread-conversation-sender"></p>
+          </header>
+          <div class="thread-conversation-row">
+            <div class="thread-messages" id="thread-messages">
+              <p id="thread-loading" class="muted">Loading…</p>
+              <div id="thread-messages-list" class="hidden"></div>
+              <p id="thread-error" class="error hidden"></p>
+            </div>
+            <aside class="thread-details-sidebar">
+              <h2 class="thread-details-title">Thread details</h2>
+              <div class="thread-details-form">
+                <label>From</label>
+                <input type="text" id="thread-detail-from" disabled value="">
+                <label>Thread ID</label>
+                <input type="text" id="thread-detail-thread-id" disabled value="">
+                <label>First received</label>
+                <input type="text" id="thread-detail-first-received" disabled value="">
+                <label>Created</label>
+                <input type="text" id="thread-detail-created" disabled value="">
+                <label>Updated</label>
+                <input type="text" id="thread-detail-updated" disabled value="">
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div id="option3-view" class="card hidden"><h1>Option 3</h1><p class="muted">Placeholder.</p></div>
+        <div id="option4-view" class="card hidden"><h1>Option 4</h1><p class="muted">Placeholder.</p></div>
+        <div id="option5-view" class="card hidden"><h1>Option 5</h1><p class="muted">Placeholder.</p></div>
+        <div id="option6-view" class="card hidden"><h1>Option 6</h1><p class="muted">Placeholder.</p></div>
+        <div id="option7-view" class="card hidden"><h1>Option 7</h1><p class="muted">Placeholder.</p></div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "aba-basic-auth-site",
+  "private": true,
+  "scripts": {
+    "build": "cd server && npm ci",
+    "start": "node server/src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
